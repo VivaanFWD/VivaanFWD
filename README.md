@@ -1,19 +1,16 @@
 ![Banner](Gourav_Github_Banner_image.png)
 
-<!---
-VivaanFWD/VivaanFWD is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
 
 <h1 align="center">Hi 👋, I'm Gourav</h1>
-<h3 align="center">BCA Graduate | Aspiring Software Engineer</h3>
+<!-- <h3 align="center">BCA Graduate | Aspiring Software Engineer</h3> -->
+<h3 align="center">BCA & MCA Graduate | Aspiring Software Engineer</h3>
 
 ---
 
 ## 🚀 About Me
-- 🎓 BCA Graduate  
+- 🎓 BCA & MCA Graduate  
 - 💻 Interested in AI, Full Stack & Enterprise ECM  
-- 📚 Currently learning Java, Spring Boot, Git  
+- 📚 Currently learning Java, Spring Boot, Version Control, ML, DL, SD,
 
 ---
 
@@ -35,7 +32,7 @@ You can click the Preview link to take a look at your changes.
 
 <p align="center">
   <img
-    src="https://skillicons.dev/icons?i=java,python,html,css,js,git,github"
+    src="https://skillicons.dev/icons?i=java,python,html,css,js,git,github,py"
     alt="Java, Python, HTML, CSS, JavaScript, Git, GitHub"
   />
 </p>
